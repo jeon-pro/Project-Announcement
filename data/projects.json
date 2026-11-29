@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-28T07:26:35.184884+00:00",
+  "generated_at": "2026-11-29T06:58:15.850255+00:00",
   "count": 104,
   "items": [
     {
@@ -356,20 +356,6 @@
     },
     {
       "source": "크몽엔터프라이즈",
-      "title": "[선릉] 현대모비스 창고관리 EAI 개발",
-      "url": "https://kmong.com/enterprise/requests/227483",
-      "budget": "7,500,000원/월",
-      "posted_at": "",
-      "work_type": "상주",
-      "tags": [
-        "상주",
-        "IT·프로그래밍",
-        "시스템·네트워크·인프라",
-        "90일"
-      ]
-    },
-    {
-      "source": "크몽엔터프라이즈",
       "title": "서울시 방문건강관리사업 홍보 AI 영상툰(썰툰) 제작",
       "url": "https://kmong.com/enterprise/requests/227480",
       "budget": "5,000,000원",
@@ -706,6 +692,34 @@
     },
     {
       "source": "크몽엔터프라이즈",
+      "title": "[선릉] 현대모비스 창고관리 EAI 개발",
+      "url": "https://kmong.com/enterprise/requests/227483",
+      "budget": "7,500,000원/월",
+      "posted_at": "",
+      "work_type": "상주",
+      "tags": [
+        "상주",
+        "IT·프로그래밍",
+        "시스템·네트워크·인프라",
+        "90일"
+      ]
+    },
+    {
+      "source": "크몽엔터프라이즈",
+      "title": "사내 웹진 디자인 개편, 퍼블리싱 및 웹사이트 유지보수",
+      "url": "https://kmong.com/enterprise/requests/227476",
+      "budget": "5,000,000원",
+      "posted_at": "",
+      "work_type": "원격",
+      "tags": [
+        "외주",
+        "디자인",
+        "웹·모바일 디자인",
+        "46일"
+      ]
+    },
+    {
+      "source": "크몽엔터프라이즈",
       "title": "교육용 웹 앱 회원 로그인 및 정기결제, DB 연동",
       "url": "https://kmong.com/enterprise/requests/227441",
       "budget": "5,000,000원",
@@ -940,20 +954,6 @@
         "IT·프로그래밍",
         "보안",
         "360일"
-      ]
-    },
-    {
-      "source": "크몽엔터프라이즈",
-      "title": "울산 CCR룸 PLC 제어반 제작 및 설치 프로젝트",
-      "url": "https://kmong.com/enterprise/requests/227391",
-      "budget": "15,000,000원",
-      "posted_at": "",
-      "work_type": "원격",
-      "tags": [
-        "외주",
-        "IT·프로그래밍",
-        "하드웨어",
-        "32일"
       ]
     },
     {
