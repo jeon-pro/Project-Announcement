@@ -1,16 +1,45 @@
 {
-  "generated_at": "2026-11-29T06:58:15.850255+00:00",
-  "count": 104,
+  "generated_at": "2026-11-30T07:45:44.985824+00:00",
+  "count": 70,
   "items": [
     {
       "source": "위시켓",
-      "title": "셀프 포토부스 프로그램 꾸미기 기능 추가 개발",
-      "url": "https://project.wishket.com/project/159882/",
-      "budget": "10,000,000원",
-      "posted_at": "2026-11-26",
+      "title": "비트코인 공개키 연산 기반 부호(+/-) 판별 알고리즘 및 윈도우 프로그램 개발",
+      "url": "https://project.wishket.com/project/159908/",
+      "budget": "5,000,000원",
+      "posted_at": "2026-11-30",
       "work_type": "원격",
       "tags": [
         "외주"
+      ]
+    },
+    {
+      "source": "위시켓",
+      "title": "AI 기반 여행 통합 플랫폼 개발",
+      "url": "https://project.wishket.com/project/159876/",
+      "budget": "10,000,000원",
+      "posted_at": "2026-11-30",
+      "work_type": "원격",
+      "tags": [
+        "외주"
+      ]
+    },
+    {
+      "source": "위시켓",
+      "title": "의료 영상 AI 분석 프로그램 개발",
+      "url": "https://project.wishket.com/project/159822/",
+      "budget": "협의 후 결정",
+      "posted_at": "2026-11-24",
+      "work_type": "원격",
+      "tags": [
+        "외주",
+        "AWS",
+        "Docker",
+        "Electron",
+        "express.js",
+        "Kotlin",
+        "Node.js",
+        "PostgreSQL"
       ]
     },
     {
@@ -24,6 +53,24 @@
         "외주",
         "Python",
         "TypeScript"
+      ]
+    },
+    {
+      "source": "위시켓",
+      "title": "주식 커뮤니티 앱 디자인 시스템·핵심 화면 UI 디자인",
+      "url": "https://project.wishket.com/project/159913/",
+      "budget": "2,000,000원",
+      "posted_at": "2026-11-30",
+      "work_type": "원격",
+      "tags": [
+        "외주",
+        "ADOBE XD",
+        "AWS",
+        "express.js",
+        "Figma",
+        "Firebase",
+        "MongoDB",
+        "Node.js"
       ]
     },
     {
@@ -50,39 +97,39 @@
     },
     {
       "source": "위시켓",
-      "title": "교사용 AI 문항·서식 생성 품질 고도화 템플릿 솔루션 MVP",
-      "url": "https://project.wishket.com/project/159781/",
-      "budget": "5,000,000원",
-      "posted_at": "2026-11-23",
+      "title": "사진 아카이브 홈페이지 구축",
+      "url": "https://project.wishket.com/project/159915/",
+      "budget": "3,000,000원",
+      "posted_at": "2026-11-30",
+      "work_type": "원격",
+      "tags": [
+        "외주"
+      ]
+    },
+    {
+      "source": "위시켓",
+      "title": "컨포멀 코팅기 PC 제어 S/W 개발",
+      "url": "https://project.wishket.com/project/159842/",
+      "budget": "30,000,000원",
+      "posted_at": "2026-11-30",
       "work_type": "원격",
       "tags": [
         "외주",
-        "LLM",
-        "next.js",
-        "Node.js",
-        "PostgreSQL",
-        "Python",
-        "supabase",
-        "TypeScript"
+        "C#",
+        "Git",
+        "MES",
+        "SQL Server",
+        "visual studio",
+        "Windows API",
+        "Winform 개발"
       ]
     },
     {
       "source": "위시켓",
-      "title": "사케 셀렉트숍 고객용 검색·추천 웹앱 및 상품·재고 관리자 개발",
-      "url": "https://project.wishket.com/project/159783/",
-      "budget": "2,000,000원",
-      "posted_at": "2026-11-23",
-      "work_type": "원격",
-      "tags": [
-        "외주"
-      ]
-    },
-    {
-      "source": "위시켓",
-      "title": "HMI 패널 PC용 Single Board(마더보드) 설계 개발",
-      "url": "https://project.wishket.com/project/159769/",
+      "title": "로컬 브랜드 회원제 홈페이지 백엔드·관리자 개발 (화면 시안 제공)",
+      "url": "https://project.wishket.com/project/159902/",
       "budget": "협의 후 결정",
-      "posted_at": "2026-11-20",
+      "posted_at": "2026-11-30",
       "work_type": "원격",
       "tags": [
         "외주"
@@ -90,35 +137,40 @@
     },
     {
       "source": "위시켓",
-      "title": "TypeScript 서버 인증·인가 코드 독립 기술 및 보안 검토",
-      "url": "https://project.wishket.com/project/159771/",
-      "budget": "1,000,000원",
-      "posted_at": "2026-11-20",
-      "work_type": "원격",
+      "title": "대기업 DataLake 대규모 비정형 데이터 처리 개발",
+      "url": "https://project.wishket.com/project/159807/",
+      "budget": "9,000,000원/월",
+      "posted_at": "2026-11-24",
+      "work_type": "상주",
       "tags": [
-        "외주"
+        "기간제",
+        "iceburg · 2년 이상",
+        "Spark · 2년 이상",
+        "Flink · 경력 무관",
+        "k8s · 3년 이상"
       ]
     },
     {
       "source": "위시켓",
-      "title": "직영 8개 캠퍼스 보습학원 통합 관리 웹 프로그램 구축",
-      "url": "https://project.wishket.com/project/159890/",
-      "budget": "50,000,000원",
-      "posted_at": "2026-11-27",
-      "work_type": "원격",
+      "title": "K8s 기반 DataLake 분산 처리 플랫폼 구축·운영",
+      "url": "https://project.wishket.com/project/159810/",
+      "budget": "9,000,000원/월",
+      "posted_at": "2026-11-24",
+      "work_type": "상주",
       "tags": [
-        "외주"
+        "기간제",
+        "k8s · 5년 이상"
       ]
     },
     {
       "source": "위시켓",
-      "title": "판촉물 쇼핑몰 실시간 1:1 상담 채팅 솔루션 구축·연동",
-      "url": "https://project.wishket.com/project/159773/",
-      "budget": "20,000,000원",
-      "posted_at": "2026-11-27",
-      "work_type": "원격",
+      "title": "Python/Oracle 기반 카드사 ML 파이프라인 마이그레이션 · 운영연계 엔지니어",
+      "url": "https://project.wishket.com/project/159745/",
+      "budget": "협의 후 결정",
+      "posted_at": "2026-11-19",
+      "work_type": "상주",
       "tags": [
-        "외주"
+        "기간제"
       ]
     },
     {
@@ -159,51 +211,45 @@
     },
     {
       "source": "위시켓",
-      "title": "Figma 기반 금융사 모바일 앱 차세대 구축 UX/UI 프로덕트 디자인",
-      "url": "https://project.wishket.com/project/159645/",
-      "budget": "4,000,000원/월",
-      "posted_at": "2026-11-13",
-      "work_type": "상주",
-      "tags": [
-        "기간제"
-      ]
-    },
-    {
-      "source": "위시켓",
-      "title": "Java/Spring Boot·React/Vue 기반 공공·민간 SI/SM 웹 서비스 풀스택 개발",
-      "url": "https://project.wishket.com/project/159636/",
-      "budget": "4,000,000원/월",
-      "posted_at": "2026-11-13",
+      "title": "의료 IT 모바일 솔루션 앱 개발 (Swift or Kotlin)",
+      "url": "https://project.wishket.com/project/158304/",
+      "budget": "6,000,000원/월",
+      "posted_at": "2026-09-16",
       "work_type": "상주",
       "tags": [
         "기간제",
-        "Java · 경력 무관",
-        "Spring Boot · 경력 무관",
-        "Spring MVC · 경력 무관",
-        "Spring data jpa · 경력 무관",
-        "Redis · 경력 무관",
-        "spring Security · 경력 무관",
-        "MySQL · 경력 무관"
+        "confluence · 경력 무관",
+        "Git · 경력 무관",
+        "jira · 경력 무관",
+        "Android · 경력 무관",
+        "React · 경력 무관",
+        "CSS · 경력 무관",
+        "JavaScript · 경력 무관"
       ]
     },
     {
       "source": "위시켓",
-      "title": "아임웹 기반 신규 안경 브랜드 자사몰 웹디자인 (주 20시간, 재택 협의)",
-      "url": "https://project.wishket.com/project/159638/",
-      "budget": "1,800,000원/월",
-      "posted_at": "2026-11-13",
+      "title": "Figma 기반 B2B 수발주 ERP·커머스 플랫폼 UI/UX 디자인 시스템 구축 및 리디자인 (재택)",
+      "url": "https://project.wishket.com/project/159909/",
+      "budget": "3,000,000원/월",
+      "posted_at": "2026-11-30",
       "work_type": "상주",
       "tags": [
         "기간제",
-        "Photoshop · 경력 무관"
+        "Figma · 경력 무관",
+        "UIUX · 경력 무관",
+        "design system · 경력 무관",
+        "prototyping · 경력 무관",
+        "wireframe · 경력 무관",
+        "Responsive Web · 경력 무관"
       ]
     },
     {
       "source": "위시켓",
-      "title": "웹/앱 SI·SM 프로젝트 기획 및 PM",
-      "url": "https://project.wishket.com/project/159641/",
-      "budget": "4,000,000원/월",
-      "posted_at": "2026-11-13",
+      "title": "서버·네트워크·UTM/DRM 기반 제조사업장 전산 인프라 운영 엔지니어",
+      "url": "https://project.wishket.com/project/159917/",
+      "budget": "협의 후 결정",
+      "posted_at": "2026-11-30",
       "work_type": "상주",
       "tags": [
         "기간제"
@@ -211,49 +257,29 @@
     },
     {
       "source": "위시켓",
-      "title": "AI 에이전트 기반 사내 에이전트 OS 설계 기획 및 PM (재택 기반)",
-      "url": "https://project.wishket.com/project/159894/",
-      "budget": "4,000,000원/월",
-      "posted_at": "2026-11-27",
-      "work_type": "상주",
-      "tags": [
-        "기간제"
-      ]
-    },
-    {
-      "source": "위시켓",
-      "title": "Azure 클라우드 신규 서비스 풀스택 개발",
-      "url": "https://project.wishket.com/project/159897/",
+      "title": "Electron/TypeScript 기반 EMR 및 약국 처방전 플랫폼 풀스택 개발",
+      "url": "https://project.wishket.com/project/159922/",
       "budget": "5,000,000원/월",
-      "posted_at": "2026-11-27",
-      "work_type": "상주",
-      "tags": [
-        "기간제"
-      ]
-    },
-    {
-      "source": "위시켓",
-      "title": "Linux/Windows 서버 기반 KT 인프라 OS 보안점검 운영 엔지니어",
-      "url": "https://project.wishket.com/project/159899/",
-      "budget": "3,600,000원/월",
-      "posted_at": "2026-11-27",
-      "work_type": "상주",
-      "tags": [
-        "기간제"
-      ]
-    },
-    {
-      "source": "위시켓",
-      "title": "OCR 기반 금융권 AI 구축 프로젝트 PM",
-      "url": "https://project.wishket.com/project/159901/",
-      "budget": "7,000,000원/월",
-      "posted_at": "2026-11-27",
+      "posted_at": "2026-11-30",
       "work_type": "상주",
       "tags": [
         "기간제",
-        "OCR · 5년 이상",
-        "OCR(광학문자인식) · 5년 이상",
-        "SI구축 PM,PL,컨설팅,제안 · 5년 이상"
+        "emr · 경력 무관"
+      ]
+    },
+    {
+      "source": "위시켓",
+      "title": "Next.js/TypeScript 기반 사내 ERP 백오피스 프론트엔드 고도화",
+      "url": "https://project.wishket.com/project/159919/",
+      "budget": "협의 후 결정",
+      "posted_at": "2026-11-30",
+      "work_type": "상주",
+      "tags": [
+        "기간제",
+        "React · 4년 이상",
+        "TypeScript · 3년 이상",
+        "NextJS · 2년 이상",
+        "Tailwind CSS · 1년 이상"
       ]
     },
     {
@@ -352,20 +378,6 @@
         "IT·프로그래밍",
         "웹사이트・모바일앱 개발",
         "360일"
-      ]
-    },
-    {
-      "source": "크몽엔터프라이즈",
-      "title": "서울시 방문건강관리사업 홍보 AI 영상툰(썰툰) 제작",
-      "url": "https://kmong.com/enterprise/requests/227480",
-      "budget": "5,000,000원",
-      "posted_at": "",
-      "work_type": "원격",
-      "tags": [
-        "외주",
-        "영상·사진·음향",
-        "2D 애니메이션",
-        "4일"
       ]
     },
     {
@@ -482,62 +494,6 @@
     },
     {
       "source": "크몽엔터프라이즈",
-      "title": "브랜드 리뉴얼 및 패키지·캐릭터·라인업 디자인 프로젝트",
-      "url": "https://kmong.com/enterprise/requests/227402",
-      "budget": "30,000,000원",
-      "posted_at": "",
-      "work_type": "원격",
-      "tags": [
-        "외주",
-        "디자인",
-        "브랜드 디자인·가이드",
-        "45일"
-      ]
-    },
-    {
-      "source": "크몽엔터프라이즈",
-      "title": "21그램 반려동물 장례기업 유튜브 채널 기획 및 제작",
-      "url": "https://kmong.com/enterprise/requests/227448",
-      "budget": "5,000,000원",
-      "posted_at": "",
-      "work_type": "원격",
-      "tags": [
-        "외주",
-        "마케팅",
-        "콘텐츠 마케팅·브랜디드 콘텐츠",
-        "181일"
-      ]
-    },
-    {
-      "source": "크몽엔터프라이즈",
-      "title": "Unreal기반 스크린골프게임 모바일웹 UI 디자인",
-      "url": "https://kmong.com/enterprise/requests/227447",
-      "budget": "30,000,000원",
-      "posted_at": "",
-      "work_type": "원격",
-      "tags": [
-        "외주",
-        "디자인",
-        "게임 그래픽 디자인",
-        "151일"
-      ]
-    },
-    {
-      "source": "크몽엔터프라이즈",
-      "title": "[서대문] 손해보험사 화면개발 (Vue.js)",
-      "url": "https://kmong.com/enterprise/requests/227426",
-      "budget": "7,000,000원/월",
-      "posted_at": "",
-      "work_type": "상주",
-      "tags": [
-        "상주",
-        "IT·프로그래밍",
-        "프로그램 개발",
-        "90일"
-      ]
-    },
-    {
-      "source": "크몽엔터프라이즈",
       "title": "[과천역] 관제시스템 DBA/DA(PostgreSQL)",
       "url": "https://kmong.com/enterprise/requests/227450",
       "budget": "8,000,000원/월",
@@ -548,20 +504,6 @@
         "IT·프로그래밍",
         "데이터베이스",
         "210일"
-      ]
-    },
-    {
-      "source": "크몽엔터프라이즈",
-      "title": "교단 모바일 행정 앱 및 관리자 웹 구축",
-      "url": "https://kmong.com/enterprise/requests/227417",
-      "budget": "15,000,000원",
-      "posted_at": "",
-      "work_type": "원격",
-      "tags": [
-        "외주",
-        "IT·프로그래밍",
-        "웹사이트・모바일앱 개발",
-        "86일"
       ]
     },
     {
@@ -580,90 +522,6 @@
     },
     {
       "source": "크몽엔터프라이즈",
-      "title": "[선릉] 영업지원 수수료 개발/운영 (ProFrame)",
-      "url": "https://kmong.com/enterprise/requests/227412",
-      "budget": "7,500,000원/월",
-      "posted_at": "",
-      "work_type": "상주",
-      "tags": [
-        "상주",
-        "IT·프로그래밍",
-        "프로그램 개발",
-        "360일"
-      ]
-    },
-    {
-      "source": "크몽엔터프라이즈",
-      "title": "[학동] 데이터 거버넌스/플랫폼 아키텍처 컨설팅 DA",
-      "url": "https://kmong.com/enterprise/requests/227390",
-      "budget": "10,000,000원/월",
-      "posted_at": "",
-      "work_type": "상주",
-      "tags": [
-        "상주",
-        "IT·프로그래밍",
-        "IT컨설팅",
-        "180일"
-      ]
-    },
-    {
-      "source": "크몽엔터프라이즈",
-      "title": "언리얼 엔진 기반 스크린골프 게임 UI 디자인",
-      "url": "https://kmong.com/enterprise/requests/227336",
-      "budget": "5,000,000원/월",
-      "posted_at": "",
-      "work_type": "상주",
-      "tags": [
-        "상주",
-        "디자인",
-        "게임 그래픽 디자인",
-        "180일"
-      ]
-    },
-    {
-      "source": "크몽엔터프라이즈",
-      "title": "구내방송 제품 개발(하드웨어, 소프트웨어 포함)",
-      "url": "https://kmong.com/enterprise/requests/227370",
-      "budget": "50,000,000원",
-      "posted_at": "",
-      "work_type": "원격",
-      "tags": [
-        "외주",
-        "IT·프로그래밍",
-        "시스템·네트워크·인프라",
-        "211일"
-      ]
-    },
-    {
-      "source": "크몽엔터프라이즈",
-      "title": "통합배선반 제품 개발(하드웨어, 소프트웨어 포함)",
-      "url": "https://kmong.com/enterprise/requests/227371",
-      "budget": "50,000,000원",
-      "posted_at": "",
-      "work_type": "원격",
-      "tags": [
-        "외주",
-        "IT·프로그래밍",
-        "시스템·네트워크·인프라",
-        "211일"
-      ]
-    },
-    {
-      "source": "크몽엔터프라이즈",
-      "title": "[여의도] 방화벽/IPS 보안정책 최적화 및 운영",
-      "url": "https://kmong.com/enterprise/requests/227367",
-      "budget": "7,000,000원/월",
-      "posted_at": "",
-      "work_type": "상주",
-      "tags": [
-        "상주",
-        "IT·프로그래밍",
-        "보안",
-        "360일"
-      ]
-    },
-    {
-      "source": "크몽엔터프라이즈",
       "title": "ERP 시스템 전환·데이터 이관 백엔드 개발자 채용",
       "url": "https://kmong.com/enterprise/requests/227333",
       "budget": "5,000,000원/월",
@@ -674,20 +532,6 @@
         "IT·프로그래밍",
         "프로그램 개발",
         "90일"
-      ]
-    },
-    {
-      "source": "크몽엔터프라이즈",
-      "title": "[여의도] 금융권 스타뱅킹·인터넷뱅킹 프론트 개발 운영",
-      "url": "https://kmong.com/enterprise/requests/227331",
-      "budget": "6,500,000원/월",
-      "posted_at": "",
-      "work_type": "상주",
-      "tags": [
-        "상주",
-        "IT·프로그래밍",
-        "웹사이트・모바일앱 개발",
-        "360일"
       ]
     },
     {
@@ -720,6 +564,48 @@
     },
     {
       "source": "크몽엔터프라이즈",
+      "title": "브랜드 리뉴얼 및 패키지·캐릭터·라인업 디자인 프로젝트",
+      "url": "https://kmong.com/enterprise/requests/227402",
+      "budget": "30,000,000원",
+      "posted_at": "",
+      "work_type": "원격",
+      "tags": [
+        "외주",
+        "디자인",
+        "브랜드 디자인·가이드",
+        "45일"
+      ]
+    },
+    {
+      "source": "크몽엔터프라이즈",
+      "title": "[종각역] SC은행 사업관리·품질관리(PMO)",
+      "url": "https://kmong.com/enterprise/requests/227432",
+      "budget": "6,500,000원/월",
+      "posted_at": "",
+      "work_type": "상주",
+      "tags": [
+        "상주",
+        "기획",
+        "PM・PO",
+        "270일"
+      ]
+    },
+    {
+      "source": "크몽엔터프라이즈",
+      "title": "21그램 반려동물 장례기업 유튜브 채널 기획 및 제작",
+      "url": "https://kmong.com/enterprise/requests/227448",
+      "budget": "5,000,000원",
+      "posted_at": "",
+      "work_type": "원격",
+      "tags": [
+        "외주",
+        "마케팅",
+        "콘텐츠 마케팅·브랜디드 콘텐츠",
+        "181일"
+      ]
+    },
+    {
+      "source": "크몽엔터프라이즈",
       "title": "교육용 웹 앱 회원 로그인 및 정기결제, DB 연동",
       "url": "https://kmong.com/enterprise/requests/227441",
       "budget": "5,000,000원",
@@ -734,6 +620,20 @@
     },
     {
       "source": "크몽엔터프라이즈",
+      "title": "Unreal기반 스크린골프게임 모바일웹 UI 디자인",
+      "url": "https://kmong.com/enterprise/requests/227447",
+      "budget": "30,000,000원",
+      "posted_at": "",
+      "work_type": "원격",
+      "tags": [
+        "외주",
+        "디자인",
+        "게임 그래픽 디자인",
+        "151일"
+      ]
+    },
+    {
+      "source": "크몽엔터프라이즈",
       "title": "모바일청첩장 제작 플랫폼 개발",
       "url": "https://kmong.com/enterprise/requests/227443",
       "budget": "10,000,000원",
@@ -744,6 +644,20 @@
         "IT·프로그래밍",
         "웹사이트・모바일앱 개발",
         "37일"
+      ]
+    },
+    {
+      "source": "크몽엔터프라이즈",
+      "title": "[서대문] 손해보험사 화면개발 (Vue.js)",
+      "url": "https://kmong.com/enterprise/requests/227426",
+      "budget": "7,000,000원/월",
+      "posted_at": "",
+      "work_type": "상주",
+      "tags": [
+        "상주",
+        "IT·프로그래밍",
+        "프로그램 개발",
+        "90일"
       ]
     },
     {
@@ -832,6 +746,20 @@
     },
     {
       "source": "크몽엔터프라이즈",
+      "title": "교단 모바일 행정 앱 및 관리자 웹 구축",
+      "url": "https://kmong.com/enterprise/requests/227417",
+      "budget": "15,000,000원",
+      "posted_at": "",
+      "work_type": "원격",
+      "tags": [
+        "외주",
+        "IT·프로그래밍",
+        "웹사이트・모바일앱 개발",
+        "86일"
+      ]
+    },
+    {
+      "source": "크몽엔터프라이즈",
       "title": "[서울] 대학 정보시스템 통합유지보수 PM/PL(제안)",
       "url": "https://kmong.com/enterprise/requests/227418",
       "budget": "7,500,000원/월",
@@ -902,6 +830,20 @@
     },
     {
       "source": "크몽엔터프라이즈",
+      "title": "[선릉] 영업지원 수수료 개발/운영 (ProFrame)",
+      "url": "https://kmong.com/enterprise/requests/227412",
+      "budget": "7,500,000원/월",
+      "posted_at": "",
+      "work_type": "상주",
+      "tags": [
+        "상주",
+        "IT·프로그래밍",
+        "프로그램 개발",
+        "360일"
+      ]
+    },
+    {
+      "source": "크몽엔터프라이즈",
       "title": "공개기사 기반 탐사보도 영상 자동 생성 파이프라인 구축",
       "url": "https://kmong.com/enterprise/requests/227400",
       "budget": "15,000,000원",
@@ -944,6 +886,20 @@
     },
     {
       "source": "크몽엔터프라이즈",
+      "title": "[화성] AI Agent·RAG 시스템 설계/개발",
+      "url": "https://kmong.com/enterprise/requests/227397",
+      "budget": "9,500,000원/월",
+      "posted_at": "",
+      "work_type": "상주",
+      "tags": [
+        "상주",
+        "IT·프로그래밍",
+        "프로그램 개발",
+        "180일"
+      ]
+    },
+    {
+      "source": "크몽엔터프라이즈",
       "title": "[방이동] 인프라 보안 시스템 및 네트워크 솔루션 운영",
       "url": "https://kmong.com/enterprise/requests/227374",
       "budget": "6,500,000원/월",
@@ -957,529 +913,73 @@
       ]
     },
     {
-      "source": "원티드긱스",
-      "title": "[상주] [여의도] 보험사 AI 데이터플랫폼 풀스택 개발자·시험이행 엔지니어 (8개월)",
-      "url": "https://www.wanted.co.kr/gigs/projects/14833",
-      "budget": "700~900만원 / 월급",
-      "posted_at": "2027-01-04",
-      "work_type": "상주",
-      "tags": [
-        "React",
-        "PostgreSQL",
-        "JMeter",
-        "Spring Boot",
-        "FastAPI",
-        "Vue.js",
-        "서버 개발자",
-        "프론트엔드 개발자"
-      ]
-    },
-    {
-      "source": "원티드긱스",
-      "title": "[상주] [여의도] 보험사 AI 데이터플랫폼 플랫폼·관제(AIOps) 엔지니어 (8개월)",
-      "url": "https://www.wanted.co.kr/gigs/projects/14832",
-      "budget": "700~900만원 / 월급",
-      "posted_at": "2027-01-04",
-      "work_type": "상주",
-      "tags": [
-        "Linux",
-        "Python",
-        "Kubernetes",
-        "Grafana",
-        "Prometheus",
-        "Argo CD",
-        "시스템,네트워크 관리자",
-        "DevOps / 시스템 관리자"
-      ]
-    },
-    {
-      "source": "원티드긱스",
-      "title": "[상주] [여의도] 보험사 AI 데이터플랫폼 문서AI·RAG·Agent 엔지니어 (8개월)",
-      "url": "https://www.wanted.co.kr/gigs/projects/14831",
-      "budget": "700~900만원 / 월급",
-      "posted_at": "2027-01-04",
-      "work_type": "상주",
-      "tags": [
-        "Python",
-        "ElasticSearch",
-        "Neo4j",
-        "RAG",
-        "LangChain",
-        "파이썬 개발자",
-        "머신러닝 엔지니어"
-      ]
-    },
-    {
-      "source": "원티드긱스",
-      "title": "[상주] [여의도] 보험사 AI 데이터플랫폼 데이터 수집·파이프라인 엔지니어 (8개월)",
-      "url": "https://www.wanted.co.kr/gigs/projects/14830",
-      "budget": "700~900만원 / 월급",
-      "posted_at": "2027-01-04",
-      "work_type": "상주",
-      "tags": [
-        "Oracle",
-        "Spark",
-        "Python",
-        "Apache Kafka",
-        "Apache Airflow",
-        "데이터 엔지니어",
-        "빅데이터 엔지니어"
-      ]
-    },
-    {
-      "source": "원티드긱스",
-      "title": "[상주] [여의도] 보험사 AI 데이터 플랫폼 PL (8개월)",
-      "url": "https://www.wanted.co.kr/gigs/projects/14829",
-      "budget": "700~900만원 / 월급",
-      "posted_at": "2026-12-28",
-      "work_type": "상주",
-      "tags": [
-        "Python",
-        "Kubernetes",
-        "Apache Airflow",
-        "웹 개발자",
-        "서버 개발자"
-      ]
-    },
-    {
-      "source": "원티드긱스",
-      "title": "[상주] [명동] 신한카드 디지털 마케팅 프로젝트 고도화 (9개월)",
-      "url": "https://www.wanted.co.kr/gigs/projects/14824",
-      "budget": "600~680만원 / 월급",
-      "posted_at": "2028-01-17",
-      "work_type": "상주",
-      "tags": [
-        "Spring",
-        "VueJS",
-        "Java",
-        "JavaScript",
-        "프론트엔드 개발자"
-      ]
-    },
-    {
-      "source": "원티드긱스",
-      "title": "[상주] [강남] 문서관리 플랫폼 프론트,백엔드 운영·유지보수 개발자 (6개월)",
-      "url": "https://www.wanted.co.kr/gigs/projects/14823",
-      "budget": "350~350만원 / 월급",
-      "posted_at": "2026-12-28",
-      "work_type": "상주",
-      "tags": [
-        "Java",
-        "AWS",
-        "PostgreSQL",
-        "Spring Boot",
-        "웹 개발자",
-        "서버 개발자",
-        "소프트웨어 엔지니어",
-        "프론트엔드 개발자"
-      ]
-    },
-    {
-      "source": "원티드긱스",
-      "title": "[상주] [시청] Python/Oracle 기반 ML 파이프라인 마이그레이션 · 운영연계 (3개월)",
-      "url": "https://www.wanted.co.kr/gigs/projects/14820",
-      "budget": "700~900만원 / 월급",
-      "posted_at": "2026-11-30",
-      "work_type": "상주",
-      "tags": [
-        "Python",
-        "데이터 엔지니어",
-        "파이썬 개발자",
-        "머신러닝 엔지니어"
-      ]
-    },
-    {
-      "source": "원티드긱스",
-      "title": "[상주] [중구] AI Engineer (3개월)",
-      "url": "https://www.wanted.co.kr/gigs/projects/14819",
-      "budget": "450~500만원 / 월급",
-      "posted_at": "2026-12-01",
-      "work_type": "상주",
-      "tags": [
-        "LLM 기반 업무 자동화 설계",
-        "LLMOps",
-        "파이썬 개발자",
-        "머신러닝 엔지니어"
-      ]
-    },
-    {
-      "source": "원티드긱스",
-      "title": "[상주] [여의도] 현대차 증권 운영 (12개월)",
-      "url": "https://www.wanted.co.kr/gigs/projects/14817",
-      "budget": "500~600만원 / 월급",
-      "posted_at": "2026-12-01",
-      "work_type": "상주",
-      "tags": [
-        "Java",
-        "웹 개발자"
-      ]
-    },
-    {
-      "source": "원티드긱스",
-      "title": "[상주] [수원] 대기업 AI Architect (3개월)",
-      "url": "https://www.wanted.co.kr/gigs/projects/14816",
-      "budget": "800~1000만원 / 월급",
-      "posted_at": "2026-12-01",
-      "work_type": "상주",
-      "tags": [
-        "Python",
-        "웹 개발자",
-        "서버 개발자"
-      ]
-    },
-    {
-      "source": "원티드긱스",
-      "title": "[상주] [수원] 삼성전자 AI 개발자 서버 /프론트 (3개월)",
-      "url": "https://www.wanted.co.kr/gigs/projects/14815",
-      "budget": "600~800만원 / 월급",
-      "posted_at": "2026-12-01",
-      "work_type": "상주",
-      "tags": [
-        "Python",
-        "TypeScript",
-        "웹 개발자",
-        "서버 개발자"
-      ]
-    },
-    {
-      "source": "원티드긱스",
-      "title": "[상주] [수원] 대기업 AI 개발리드 (3개월)",
-      "url": "https://www.wanted.co.kr/gigs/projects/14814",
-      "budget": "700~1000만원 / 월급",
-      "posted_at": "2026-11-25",
-      "work_type": "상주",
-      "tags": [
-        "Python",
-        "TypeScript",
-        "웹 개발자",
-        "서버 개발자"
-      ]
-    },
-    {
-      "source": "원티드긱스",
-      "title": "[상주] [강남] 건설사 주거서비스 앱/웹 구축 (15개월)",
-      "url": "https://www.wanted.co.kr/gigs/projects/14811",
-      "budget": "750~1000만원 / 월급",
-      "posted_at": "2026-12-01",
-      "work_type": "상주",
-      "tags": [
-        "Android",
-        "iOS",
-        "TypeScript",
-        "React Native",
-        "Next.js",
-        "웹 개발자",
-        "소프트웨어 엔지니어",
-        "프론트엔드 개발자"
-      ]
-    },
-    {
-      "source": "원티드긱스",
-      "title": "[상주] [강남] 건설사 주거서비스 앱/웹 구축 (15개월)",
-      "url": "https://www.wanted.co.kr/gigs/projects/14810",
-      "budget": "750~1100만원 / 월급",
-      "posted_at": "2026-12-01",
-      "work_type": "상주",
-      "tags": [
-        "GitLab",
-        "MySQL",
-        "Spring",
-        "AWS",
-        "Maven",
-        "PostgreSQL",
-        "Spring Boot",
-        "Mybatis"
-      ]
-    },
-    {
-      "source": "원티드긱스",
-      "title": "[상주] [남태평역] 클라우드 보안 운영 (12개월)",
-      "url": "https://www.wanted.co.kr/gigs/projects/14801",
-      "budget": "650~750만원 / 월급",
-      "posted_at": "2026-12-01",
-      "work_type": "상주",
-      "tags": [
-        "Python",
-        "AWS",
-        "DevOps / 시스템 관리자",
-        "보안 엔지니어"
-      ]
-    },
-    {
-      "source": "원티드긱스",
-      "title": "[상주] [문래]GS홈쇼핑 WMS  재구축 Java·React 개발자 모집 (11개월)",
-      "url": "https://www.wanted.co.kr/gigs/projects/14793",
-      "budget": "700~730만원 / 월급",
-      "posted_at": "2027-01-04",
-      "work_type": "상주",
-      "tags": [
-        "MySQL",
-        "React",
-        "Java",
-        "API",
-        "JPA",
-        "Spring Boot",
-        "Claude",
-        "웹 개발자"
-      ]
-    },
-    {
-      "source": "원티드긱스",
-      "title": "[상주] [문래] 슈퍼마켓 배치 시스템 전환 개발자 모집 (고급 / 1명) (6개월)",
-      "url": "https://www.wanted.co.kr/gigs/projects/14792",
-      "budget": "700~720만원 / 월급",
-      "posted_at": "2026-12-01",
-      "work_type": "상주",
-      "tags": [
-        "Python",
-        "ETL",
-        "Apache Airflow",
-        "서버 개발자",
-        "데이터 엔지니어",
-        "파이썬 개발자"
-      ]
-    },
-    {
-      "source": "원티드긱스",
-      "title": "[상주] [종각] 제일은행 AWS 클라우드 네트워크 인프라 구축 (4개월)",
-      "url": "https://www.wanted.co.kr/gigs/projects/14790",
-      "budget": "700~900만원 / 월급",
-      "posted_at": "2026-12-01",
-      "work_type": "상주",
-      "tags": [
-        "AWS",
-        "방화벽",
-        "네트워크 인프라",
-        "EC2",
-        "시스템,네트워크 관리자",
-        "DevOps / 시스템 관리자"
-      ]
-    },
-    {
-      "source": "원티드긱스",
-      "title": "[상주] [광화문] 우체국금융 DR ISP 사업 (4개월)",
-      "url": "https://www.wanted.co.kr/gigs/projects/14788",
-      "budget": "700~800만원 / 월급",
-      "posted_at": "2026-11-23",
-      "work_type": "상주",
-      "tags": [
-        "Python",
-        "웹 개발자"
-      ]
-    },
-    {
-      "source": "원티드긱스",
-      "title": "[상주] [청라][영역1][영역2] 하나은행 시금고 구축 (추가 모집) (2개월)",
-      "url": "https://www.wanted.co.kr/gigs/projects/14779",
-      "budget": "600~950만원 / 월급",
-      "posted_at": "2026-12-01",
-      "work_type": "상주",
-      "tags": [
-        "Spring",
-        "Java",
-        "ProC",
-        "ProFrame",
-        "websquare",
-        "서버 개발자",
-        "자바 개발자",
-        "C,C++ 개발자"
-      ]
-    },
-    {
-      "source": "원티드긱스",
-      "title": "[상주] [시청역] Python 시스템 마이그레이션 및 백엔드/ML 엔지니어 모집 (고급) (3개월)",
-      "url": "https://www.wanted.co.kr/gigs/projects/14775",
-      "budget": "700~900만원 / 월급",
-      "posted_at": "2026-11-18",
-      "work_type": "상주",
-      "tags": [
-        "Oracle",
-        "Python",
-        "SQL",
-        "FastAPI",
-        "파이썬 개발자",
-        "머신러닝 엔지니어"
-      ]
-    },
-    {
-      "source": "원티드긱스",
-      "title": "[상주] [화성] 대기업 폐쇄망 환경 AI Engineer (2개월)",
-      "url": "https://www.wanted.co.kr/gigs/projects/14767",
-      "budget": "300~500만원 / 월급",
-      "posted_at": "2026-11-16",
-      "work_type": "상주",
-      "tags": [
-        "Python",
-        "API",
-        "RAG",
-        "머신러닝 엔지니어"
-      ]
-    },
-    {
-      "source": "원티드긱스",
-      "title": "[상주] [여의도 상주] 금융사 모바일 앱 차세대 구축 백엔드 개발자 (1개월)",
-      "url": "https://www.wanted.co.kr/gigs/projects/14763",
-      "budget": "500~500만원 / 프로젝트 전체",
-      "posted_at": "2026-11-10",
-      "work_type": "상주",
-      "tags": [
-        "Java",
-        "API",
-        "금융 기관",
-        "백엔드 개발",
-        "Spring Boot",
-        "프론트엔드 개발자",
-        "자바 개발자"
-      ]
-    },
-    {
-      "source": "원티드긱스",
-      "title": "[상주] [구로] Private LLM 실시간 강의 (2개월)",
-      "url": "https://www.wanted.co.kr/gigs/projects/14762",
-      "budget": "800~1000만원 / 월급",
-      "posted_at": "2026-11-16",
-      "work_type": "상주",
-      "tags": [
-        "LLM 기반 업무 자동화 설계",
-        "LLM Function Calling",
-        "LLM Evaluation",
-        "LLM Fine-tuning (LoRA",
-        "SFT)",
-        "머신러닝 엔지니어",
-        "데이터 사이언티스트",
-        "보안 엔지니어"
-      ]
-    },
-    {
-      "source": "원티드긱스",
-      "title": "[상주] [청라] 하나은행 시금고 구축 AA (3개월)",
-      "url": "https://www.wanted.co.kr/gigs/projects/14756",
-      "budget": "900~1000만원 / 월급",
-      "posted_at": "2026-11-23",
-      "work_type": "상주",
-      "tags": [
-        "Java",
-        "JavaScript",
-        "서버 개발자",
-        "소프트웨어 엔지니어"
-      ]
-    },
-    {
-      "source": "원티드긱스",
-      "title": "[상주] [인덕원] NH농협은행 자산관리시스템(회계·예산) 기능 개선 및 고도화 (7개월)",
-      "url": "https://www.wanted.co.kr/gigs/projects/14755",
-      "budget": "500~550만원 / 월급",
-      "posted_at": "2026-12-01",
-      "work_type": "상주",
-      "tags": [
-        "Oracle",
-        "Java",
-        "SQL",
-        "Spring Boot",
-        "websquare",
-        "웹 개발자",
-        "자바 개발자"
-      ]
-    },
-    {
-      "source": "원티드긱스",
-      "title": "[상주] [나주] 우체국 예금업무 운영(3년) (24개월)",
-      "url": "https://www.wanted.co.kr/gigs/projects/14754",
-      "budget": "500~520만원 / 월급",
-      "posted_at": "2027-01-01",
-      "work_type": "상주",
-      "tags": [
-        "Java",
-        "JSP",
-        "자바 개발자"
-      ]
-    },
-    {
-      "source": "원티드긱스",
-      "title": "[상주] [판교] AI 음성 모델 관리 서비스 프론트엔드 개발 (3개월)",
-      "url": "https://www.wanted.co.kr/gigs/projects/14740",
-      "budget": "450~500만원 / 월급",
-      "posted_at": "2026-11-30",
-      "work_type": "상주",
-      "tags": [
-        "B2B",
-        "TypeScript",
-        "React.js",
-        "Figma",
-        "Next.js",
-        "Zustand",
-        "프론트엔드 개발자"
-      ]
-    },
-    {
-      "source": "원티드긱스",
-      "title": "[상주] [여의도] 시계열 AI 예측 모델 엔지니어 (AI/ML Engineer) (3개월)",
-      "url": "https://www.wanted.co.kr/gigs/projects/14739",
-      "budget": "450~500만원 / 월급",
-      "posted_at": "2026-11-03",
-      "work_type": "상주",
-      "tags": [
-        "Python",
-        "Machine Learning",
-        "머신러닝 엔지니어"
-      ]
-    },
-    {
-      "source": "원티드긱스",
-      "title": "[상주] [서울역] ASP.NET/C# 기반 금융사 글로벌 시스템 운영 및 개발 (12개월)",
-      "url": "https://www.wanted.co.kr/gigs/projects/14718",
-      "budget": "600~620만원 / 월급",
-      "posted_at": "2026-11-23",
-      "work_type": "상주",
-      "tags": [
-        "ASP .NET",
-        "JavaScript",
-        "jQuery",
-        "웹 개발자"
-      ]
-    },
-    {
-      "source": "원티드긱스",
-      "title": "[원격] [에이전시] [팀단위 지원] React 개발자 모집 (3개월)",
-      "url": "https://www.wanted.co.kr/gigs/projects/14700",
-      "budget": "350~550만원 / 월급",
-      "posted_at": "2026-11-02",
+      "source": "크몽엔터프라이즈",
+      "title": "울산 CCR룸 PLC 제어반 제작 및 설치 프로젝트",
+      "url": "https://kmong.com/enterprise/requests/227391",
+      "budget": "15,000,000원",
+      "posted_at": "",
       "work_type": "원격",
       "tags": [
-        "React",
-        "Java",
-        "JavaScript",
-        "Figma",
-        "서버 개발자",
-        "프론트엔드 개발자"
+        "외주",
+        "IT·프로그래밍",
+        "하드웨어",
+        "32일"
       ]
     },
     {
-      "source": "원티드긱스",
-      "title": "[상주] [분당] 네트워크 운영 담당자 (12개월)",
-      "url": "https://www.wanted.co.kr/gigs/projects/14693",
-      "budget": "250~400만원 / 월급",
-      "posted_at": "2026-11-01",
+      "source": "크몽엔터프라이즈",
+      "title": "[학동] 데이터 거버넌스/플랫폼 아키텍처 컨설팅 DA",
+      "url": "https://kmong.com/enterprise/requests/227390",
+      "budget": "10,000,000원/월",
+      "posted_at": "",
       "work_type": "상주",
       "tags": [
-        "Law IP",
-        "TCP",
-        "Cisco",
-        "VLAN",
-        "시스템,네트워크 관리자",
-        "보안 엔지니어"
+        "상주",
+        "IT·프로그래밍",
+        "IT컨설팅",
+        "180일"
       ]
     },
     {
-      "source": "원티드긱스",
-      "title": "[상주] [영등포] AI 기반 IOT 데이터 도로결빙 예측 시스템 데이터사이언티스트 (3개월)",
-      "url": "https://www.wanted.co.kr/gigs/projects/14661",
-      "budget": "300~350만원 / 월급",
-      "posted_at": "2026-10-12",
+      "source": "크몽엔터프라이즈",
+      "title": "K뷰티 리워드형 크라우드펀딩몰 MVP 개발",
+      "url": "https://kmong.com/enterprise/requests/227386",
+      "budget": "15,000,000원",
+      "posted_at": "",
+      "work_type": "원격",
+      "tags": [
+        "외주",
+        "IT·프로그래밍",
+        "웹사이트・모바일앱 개발",
+        "78일"
+      ]
+    },
+    {
+      "source": "크몽엔터프라이즈",
+      "title": "언리얼 엔진 기반 스크린골프 게임 UI 디자인",
+      "url": "https://kmong.com/enterprise/requests/227336",
+      "budget": "5,000,000원/월",
+      "posted_at": "",
       "work_type": "상주",
       "tags": [
-        "Python",
-        "데이터 사이언티스트"
+        "상주",
+        "디자인",
+        "게임 그래픽 디자인",
+        "180일"
+      ]
+    },
+    {
+      "source": "크몽엔터프라이즈",
+      "title": "성형외과 유튜브 숏폼 편집",
+      "url": "https://kmong.com/enterprise/requests/227382",
+      "budget": "5,000,000원",
+      "posted_at": "",
+      "work_type": "원격",
+      "tags": [
+        "외주",
+        "영상·사진·음향",
+        "기업 유튜브 제작",
+        "21일"
       ]
     }
   ]
