@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-04T00:49:25.215547+00:00",
+  "generated_at": "2026-12-05T07:16:44.949185+00:00",
   "count": 70,
   "items": [
     {
@@ -50,6 +50,17 @@
     },
     {
       "source": "위시켓",
+      "title": "[카페24] 패션 브랜드 자사몰 구매 동선 UX 개선 (주문서·로그인·장바구니·상세 스킨 커스텀)",
+      "url": "https://project.wishket.com/project/159907/",
+      "budget": "협의 후 결정",
+      "posted_at": "2026-11-30",
+      "work_type": "원격",
+      "tags": [
+        "외주"
+      ]
+    },
+    {
+      "source": "위시켓",
       "title": "비트코인 공개키 연산 기반 부호(+/-) 판별 알고리즘 및 윈도우 프로그램 개발",
       "url": "https://project.wishket.com/project/159908/",
       "budget": "5,000,000원",
@@ -57,6 +68,18 @@
       "work_type": "원격",
       "tags": [
         "외주"
+      ]
+    },
+    {
+      "source": "위시켓",
+      "title": "카페24 기반 헤어 제품 판매·교육 영상 반응형 홈페이지 제작",
+      "url": "https://project.wishket.com/project/159973/",
+      "budget": "협의 후 결정",
+      "posted_at": "2026-12-04",
+      "work_type": "원격",
+      "tags": [
+        "외주",
+        "Cafe24"
       ]
     },
     {
@@ -94,28 +117,6 @@
     },
     {
       "source": "위시켓",
-      "title": "무협 게임 캐릭터 20~30종 3D 모델링·모션 및 스프라이트 제작",
-      "url": "https://project.wishket.com/project/159991/",
-      "budget": "협의 후 결정",
-      "posted_at": "2026-12-03",
-      "work_type": "원격",
-      "tags": [
-        "외주"
-      ]
-    },
-    {
-      "source": "위시켓",
-      "title": "랜딩페이지 운영 인프라(AWS·Vercel) 점검 및 비용 절감 방안 제안",
-      "url": "https://project.wishket.com/project/159990/",
-      "budget": "협의 후 결정",
-      "posted_at": "2026-12-03",
-      "work_type": "원격",
-      "tags": [
-        "외주"
-      ]
-    },
-    {
-      "source": "위시켓",
       "title": "대기업 DataLake 대규모 비정형 데이터 처리 개발",
       "url": "https://project.wishket.com/project/159807/",
       "budget": "9,000,000원/월",
@@ -143,17 +144,6 @@
     },
     {
       "source": "위시켓",
-      "title": "AI 챗봇 기반 공공기관 서비스 기술지원 및 장애 대응",
-      "url": "https://project.wishket.com/project/159507/",
-      "budget": "협의 후 결정",
-      "posted_at": "2026-11-06",
-      "work_type": "상주",
-      "tags": [
-        "기간제"
-      ]
-    },
-    {
-      "source": "위시켓",
       "title": "Python/Oracle 기반 카드사 ML 파이프라인 마이그레이션 · 운영연계 엔지니어",
       "url": "https://project.wishket.com/project/159745/",
       "budget": "협의 후 결정",
@@ -161,6 +151,77 @@
       "work_type": "상주",
       "tags": [
         "기간제"
+      ]
+    },
+    {
+      "source": "위시켓",
+      "title": "Java/React 기반 반도체 자산관리 프로젝트 풀스택 개발",
+      "url": "https://project.wishket.com/project/160000/",
+      "budget": "7,000,000원/월",
+      "posted_at": "2026-12-04",
+      "work_type": "상주",
+      "tags": [
+        "기간제"
+      ]
+    },
+    {
+      "source": "위시켓",
+      "title": "증권사 서버/단말 보안 솔루션 운영",
+      "url": "https://project.wishket.com/project/160001/",
+      "budget": "5,000,000원/월",
+      "posted_at": "2026-12-04",
+      "work_type": "상주",
+      "tags": [
+        "기간제"
+      ]
+    },
+    {
+      "source": "위시켓",
+      "title": "Kubernetes/Docker 기반 Data Lake 인프라 DevOps 및 K8s 엔지니어",
+      "url": "https://project.wishket.com/project/160004/",
+      "budget": "7,000,000원/월",
+      "posted_at": "2026-12-04",
+      "work_type": "상주",
+      "tags": [
+        "기간제"
+      ]
+    },
+    {
+      "source": "위시켓",
+      "title": "마라톤·러닝·사이클 스포츠 플랫폼 리뉴얼 UI/UX 기획 (재택 기반)",
+      "url": "https://project.wishket.com/project/159994/",
+      "budget": "2,000,000원/월",
+      "posted_at": "2026-12-04",
+      "work_type": "상주",
+      "tags": [
+        "기간제"
+      ]
+    },
+    {
+      "source": "위시켓",
+      "title": "Python/FastAPI 기반 AI Agent·RAG 시스템 백엔드 개발",
+      "url": "https://project.wishket.com/project/160002/",
+      "budget": "5,500,000원/월",
+      "posted_at": "2026-12-04",
+      "work_type": "상주",
+      "tags": [
+        "기간제",
+        "Python · 경력 무관"
+      ]
+    },
+    {
+      "source": "위시켓",
+      "title": "AI 에이전트 기반 SNS 동영상 플랫폼 인수인계 및 추가 개발",
+      "url": "https://project.wishket.com/project/160006/",
+      "budget": "협의 후 결정",
+      "posted_at": "2026-12-04",
+      "work_type": "상주",
+      "tags": [
+        "기간제",
+        "GitHub · 2년 이하",
+        "JavaScript · 5년 이하",
+        "React · 5년 이하",
+        "Node.js · 4년 이하"
       ]
     },
     {
@@ -175,78 +236,6 @@
         "모바일앱 · 6~11년",
         "React · 4~9년",
         "React Native · 경력 무관"
-      ]
-    },
-    {
-      "source": "위시켓",
-      "title": "Linux 기반 공공 AI 통합 플랫폼 데이터 연계 백엔드 개발",
-      "url": "https://project.wishket.com/project/159975/",
-      "budget": "협의 후 결정",
-      "posted_at": "2026-12-03",
-      "work_type": "상주",
-      "tags": [
-        "기간제",
-        "Linux · 경력 무관",
-        "SERVER · 경력 무관",
-        "Infra · 경력 무관",
-        "Golang · 경력 무관",
-        "Rest api · 경력 무관"
-      ]
-    },
-    {
-      "source": "위시켓",
-      "title": "글로벌 영상 플랫폼 인수인계 및 고도화 바이브 코딩",
-      "url": "https://project.wishket.com/project/159987/",
-      "budget": "3,000,000원/월",
-      "posted_at": "2026-12-03",
-      "work_type": "상주",
-      "tags": [
-        "기간제",
-        "JavaScript · 경력 무관",
-        "PostgreSQL · 경력 무관",
-        "HTML · 경력 무관",
-        "CSS3 · 경력 무관"
-      ]
-    },
-    {
-      "source": "위시켓",
-      "title": "React Native/Supabase 기반 AI 음성 언어교육 앱 풀스택 개발 (재택 기반)",
-      "url": "https://project.wishket.com/project/159984/",
-      "budget": "5,000,000원/월",
-      "posted_at": "2026-12-03",
-      "work_type": "상주",
-      "tags": [
-        "기간제"
-      ]
-    },
-    {
-      "source": "위시켓",
-      "title": "Node.js/NestJS 기반 운영 서비스 백엔드 Express.js 마이그레이션 및 보안 강화",
-      "url": "https://project.wishket.com/project/159959/",
-      "budget": "7,500,000원/월",
-      "posted_at": "2026-12-02",
-      "work_type": "상주",
-      "tags": [
-        "기간제",
-        "nest.js · 5년 이상",
-        "Node.js · 5년 이상",
-        "AWS · 5년 이상",
-        "EKS · 5년 이상",
-        "RDS(AWS) · 5년 이상",
-        "Redis · 경력 무관",
-        "Docker · 경력 무관"
-      ]
-    },
-    {
-      "source": "위시켓",
-      "title": "Flutter 기반 모바일 앱 UI/UX 화면 개발",
-      "url": "https://project.wishket.com/project/159964/",
-      "budget": "5,400,000원/월",
-      "posted_at": "2026-12-02",
-      "work_type": "상주",
-      "tags": [
-        "기간제",
-        "Flutter · 경력 무관"
       ]
     },
     {
@@ -349,20 +338,6 @@
     },
     {
       "source": "크몽엔터프라이즈",
-      "title": "인터랙티브 세션 운영 플랫폼 개발",
-      "url": "https://kmong.com/enterprise/requests/227493",
-      "budget": "20,000,000원",
-      "posted_at": "",
-      "work_type": "원격",
-      "tags": [
-        "외주",
-        "IT·프로그래밍",
-        "웹사이트・모바일앱 개발",
-        "68일"
-      ]
-    },
-    {
-      "source": "크몽엔터프라이즈",
       "title": "모바일 앱 2D 일러스트 리소스 정기 제작",
       "url": "https://kmong.com/enterprise/requests/227516",
       "budget": "5,000,000원",
@@ -387,20 +362,6 @@
         "디자인",
         "웹·모바일 디자인",
         "30일"
-      ]
-    },
-    {
-      "source": "크몽엔터프라이즈",
-      "title": "[을지로] AWS 데이터 운영 엔지니어",
-      "url": "https://kmong.com/enterprise/requests/227513",
-      "budget": "5,000,000원/월",
-      "posted_at": "",
-      "work_type": "상주",
-      "tags": [
-        "상주",
-        "IT·프로그래밍",
-        "데이터베이스",
-        "330일"
       ]
     },
     {
@@ -485,6 +446,34 @@
         "IT·프로그래밍",
         "웹사이트 개발",
         "88일"
+      ]
+    },
+    {
+      "source": "크몽엔터프라이즈",
+      "title": "인터랙티브 세션 운영 플랫폼 개발",
+      "url": "https://kmong.com/enterprise/requests/227493",
+      "budget": "20,000,000원",
+      "posted_at": "",
+      "work_type": "원격",
+      "tags": [
+        "외주",
+        "IT·프로그래밍",
+        "웹사이트・모바일앱 개발",
+        "68일"
+      ]
+    },
+    {
+      "source": "크몽엔터프라이즈",
+      "title": "[을지로] AWS 데이터 운영 엔지니어",
+      "url": "https://kmong.com/enterprise/requests/227513",
+      "budget": "5,000,000원/월",
+      "posted_at": "",
+      "work_type": "상주",
+      "tags": [
+        "상주",
+        "IT·프로그래밍",
+        "데이터베이스",
+        "330일"
       ]
     },
     {
