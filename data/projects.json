@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-26T05:31:33.698062+00:00",
+  "generated_at": "2026-12-27T05:21:45.260630+00:00",
   "count": 70,
   "items": [
     {
@@ -272,93 +272,9 @@
     },
     {
       "source": "크몽엔터프라이즈",
-      "title": "[상주/제주] 은행 보안관제 요원 (주간)",
-      "url": "https://kmong.com/enterprise/requests/227702",
-      "budget": "5,000,000원/월",
-      "posted_at": "",
-      "work_type": "상주",
-      "tags": [
-        "상주",
-        "IT·프로그래밍",
-        "보안",
-        "360일"
-      ]
-    },
-    {
-      "source": "크몽엔터프라이즈",
-      "title": "[상주] 보안 위협분석 및 침해 사고 대응 (CERT)",
-      "url": "https://kmong.com/enterprise/requests/227703",
-      "budget": "6,000,000원/월",
-      "posted_at": "",
-      "work_type": "상주",
-      "tags": [
-        "상주",
-        "IT·프로그래밍",
-        "보안",
-        "360일"
-      ]
-    },
-    {
-      "source": "크몽엔터프라이즈",
-      "title": "[상주] 거제 H사 OS 엔지니어 – Linux",
-      "url": "https://kmong.com/enterprise/requests/227704",
-      "budget": "10,000,000원/월",
-      "posted_at": "",
-      "work_type": "상주",
-      "tags": [
-        "상주",
-        "IT·프로그래밍",
-        "시스템·네트워크·인프라",
-        "360일"
-      ]
-    },
-    {
-      "source": "크몽엔터프라이즈",
-      "title": "[상주] 거제 H사 OS 엔지니어 – Windows",
-      "url": "https://kmong.com/enterprise/requests/227705",
-      "budget": "10,000,000원/월",
-      "posted_at": "",
-      "work_type": "상주",
-      "tags": [
-        "상주",
-        "IT·프로그래밍",
-        "시스템·네트워크·인프라",
-        "360일"
-      ]
-    },
-    {
-      "source": "크몽엔터프라이즈",
       "title": "[상주] 게임사 Redis,MongoDB 운영 엔지니어",
       "url": "https://kmong.com/enterprise/requests/227706",
       "budget": "8,000,000원/월",
-      "posted_at": "",
-      "work_type": "상주",
-      "tags": [
-        "상주",
-        "IT·프로그래밍",
-        "데이터베이스",
-        "360일"
-      ]
-    },
-    {
-      "source": "크몽엔터프라이즈",
-      "title": "[상주] 거제 H사 Migration 엔지니어",
-      "url": "https://kmong.com/enterprise/requests/227707",
-      "budget": "10,000,000원/월",
-      "posted_at": "",
-      "work_type": "상주",
-      "tags": [
-        "상주",
-        "IT·프로그래밍",
-        "시스템·네트워크·인프라",
-        "360일"
-      ]
-    },
-    {
-      "source": "크몽엔터프라이즈",
-      "title": "[상주] 거제 H사 DB 엔지니어",
-      "url": "https://kmong.com/enterprise/requests/227708",
-      "budget": "10,000,000원/월",
       "posted_at": "",
       "work_type": "상주",
       "tags": [
@@ -506,6 +422,90 @@
         "IT·프로그래밍",
         "AI",
         "60일"
+      ]
+    },
+    {
+      "source": "크몽엔터프라이즈",
+      "title": "[상주/제주] 은행 보안관제 요원 (주간)",
+      "url": "https://kmong.com/enterprise/requests/227702",
+      "budget": "5,000,000원/월",
+      "posted_at": "",
+      "work_type": "상주",
+      "tags": [
+        "상주",
+        "IT·프로그래밍",
+        "보안",
+        "360일"
+      ]
+    },
+    {
+      "source": "크몽엔터프라이즈",
+      "title": "[상주] 보안 위협분석 및 침해 사고 대응 (CERT)",
+      "url": "https://kmong.com/enterprise/requests/227703",
+      "budget": "6,000,000원/월",
+      "posted_at": "",
+      "work_type": "상주",
+      "tags": [
+        "상주",
+        "IT·프로그래밍",
+        "보안",
+        "360일"
+      ]
+    },
+    {
+      "source": "크몽엔터프라이즈",
+      "title": "[상주] 거제 H사 OS 엔지니어 – Linux",
+      "url": "https://kmong.com/enterprise/requests/227704",
+      "budget": "10,000,000원/월",
+      "posted_at": "",
+      "work_type": "상주",
+      "tags": [
+        "상주",
+        "IT·프로그래밍",
+        "시스템·네트워크·인프라",
+        "360일"
+      ]
+    },
+    {
+      "source": "크몽엔터프라이즈",
+      "title": "[상주] 거제 H사 OS 엔지니어 – Windows",
+      "url": "https://kmong.com/enterprise/requests/227705",
+      "budget": "10,000,000원/월",
+      "posted_at": "",
+      "work_type": "상주",
+      "tags": [
+        "상주",
+        "IT·프로그래밍",
+        "시스템·네트워크·인프라",
+        "360일"
+      ]
+    },
+    {
+      "source": "크몽엔터프라이즈",
+      "title": "[상주] 거제 H사 Migration 엔지니어",
+      "url": "https://kmong.com/enterprise/requests/227707",
+      "budget": "10,000,000원/월",
+      "posted_at": "",
+      "work_type": "상주",
+      "tags": [
+        "상주",
+        "IT·프로그래밍",
+        "시스템·네트워크·인프라",
+        "360일"
+      ]
+    },
+    {
+      "source": "크몽엔터프라이즈",
+      "title": "[상주] 거제 H사 DB 엔지니어",
+      "url": "https://kmong.com/enterprise/requests/227708",
+      "budget": "10,000,000원/월",
+      "posted_at": "",
+      "work_type": "상주",
+      "tags": [
+        "상주",
+        "IT·프로그래밍",
+        "데이터베이스",
+        "360일"
       ]
     },
     {
