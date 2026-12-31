@@ -1,7 +1,62 @@
 {
-  "generated_at": "2026-12-30T05:54:08.679183+00:00",
+  "generated_at": "2026-12-31T05:55:44.626031+00:00",
   "count": 70,
   "items": [
+    {
+      "source": "위시켓",
+      "title": "스티커·독판인쇄 쇼핑몰 구축 및 접수·조판 프로그램 연동 개발",
+      "url": "https://project.wishket.com/project/160366/",
+      "budget": "협의 후 결정",
+      "posted_at": "2026-12-31",
+      "work_type": "원격",
+      "tags": [
+        "외주"
+      ]
+    },
+    {
+      "source": "위시켓",
+      "title": "기존 홈페이지에 AI 동화 대본 생성·다운로드 기능 추가 (PHP)",
+      "url": "https://project.wishket.com/project/160365/",
+      "budget": "1,500,000원",
+      "posted_at": "2026-12-31",
+      "work_type": "원격",
+      "tags": [
+        "외주"
+      ]
+    },
+    {
+      "source": "위시켓",
+      "title": "K팝 음반·굿즈 해외 판매 자사몰 구축 (무게별 배송비·국가별 결제·Qoo10 재고 연동)",
+      "url": "https://project.wishket.com/project/160360/",
+      "budget": "협의 후 결정",
+      "posted_at": "2026-12-31",
+      "work_type": "원격",
+      "tags": [
+        "외주"
+      ]
+    },
+    {
+      "source": "위시켓",
+      "title": "건설현장 근로자 안전관리 앱 개발 (GPS 위치 확인·출근 기록)",
+      "url": "https://project.wishket.com/project/160363/",
+      "budget": "10,000,000원",
+      "posted_at": "2026-12-31",
+      "work_type": "원격",
+      "tags": [
+        "외주"
+      ]
+    },
+    {
+      "source": "위시켓",
+      "title": "사회복지시설 회계 자동화 프로그램 개발 (은행 엑셀 변환·희망이음 자동 전송·회계 대조)",
+      "url": "https://project.wishket.com/project/160342/",
+      "budget": "10,000,000원",
+      "posted_at": "2026-12-31",
+      "work_type": "원격",
+      "tags": [
+        "외주"
+      ]
+    },
     {
       "source": "위시켓",
       "title": "선상낚시 예약 웹 개발 (좌석 예약·선장 승인·출조 일정 관리)",
@@ -30,6 +85,18 @@
     },
     {
       "source": "위시켓",
+      "title": "i.MX6 기반 키오스크 메인보드 WinCE OS 개발 (BSP 포팅)",
+      "url": "https://project.wishket.com/project/160357/",
+      "budget": "협의 후 결정",
+      "posted_at": "2026-12-30",
+      "work_type": "원격",
+      "tags": [
+        "외주",
+        "WinCE"
+      ]
+    },
+    {
+      "source": "위시켓",
       "title": "AI 패션 코디 앱 MVP 개발 (퍼스널컬러·체형 진단·날씨 기반 코디 추천)",
       "url": "https://project.wishket.com/project/160341/",
       "budget": "15,000,000원",
@@ -45,72 +112,6 @@
       "url": "https://project.wishket.com/project/160332/",
       "budget": "7,000,000원",
       "posted_at": "2026-12-29",
-      "work_type": "원격",
-      "tags": [
-        "외주"
-      ]
-    },
-    {
-      "source": "위시켓",
-      "title": "식음료 매장 업무지원 AI 안경 연동 프로그램 개발",
-      "url": "https://project.wishket.com/project/160346/",
-      "budget": "1,000,000원",
-      "posted_at": "2026-12-29",
-      "work_type": "원격",
-      "tags": [
-        "외주"
-      ]
-    },
-    {
-      "source": "위시켓",
-      "title": "가구 브랜드 쇼핑몰 구축 및 1년 운영 대행 (제품 촬영·상세페이지·SNS 마케팅)",
-      "url": "https://project.wishket.com/project/160309/",
-      "budget": "협의 후 결정",
-      "posted_at": "2026-12-28",
-      "work_type": "원격",
-      "tags": [
-        "외주"
-      ]
-    },
-    {
-      "source": "위시켓",
-      "title": "사주 풀이 앱 개발 (AI 채팅 상담·운세 일일 알림·유료 결제)",
-      "url": "https://project.wishket.com/project/160286/",
-      "budget": "협의 후 결정",
-      "posted_at": "2026-12-28",
-      "work_type": "원격",
-      "tags": [
-        "외주"
-      ]
-    },
-    {
-      "source": "위시켓",
-      "title": "공유오피스 홈페이지 파트너스 기능 추가 개발",
-      "url": "https://project.wishket.com/project/160322/",
-      "budget": "협의 후 결정",
-      "posted_at": "2026-12-28",
-      "work_type": "원격",
-      "tags": [
-        "외주"
-      ]
-    },
-    {
-      "source": "위시켓",
-      "title": "산모·신생아 환자 의뢰 웹앱 개발 (병상 현황 공유·공공 병상 API 연동·긴급 의뢰 알림)",
-      "url": "https://project.wishket.com/project/160310/",
-      "budget": "10,000,000원",
-      "posted_at": "2026-12-28",
-      "work_type": "원격",
-      "tags": [
-        "외주"
-      ]
-    },
-    {
-      "source": "위시켓",
-      "title": "의료·바이오 기업 홈페이지 구축 (국문·영문 지원·제품 소개·온라인 문의)",
-      "url": "https://project.wishket.com/project/160327/",
-      "budget": "5,000,000원",
-      "posted_at": "2026-12-28",
       "work_type": "원격",
       "tags": [
         "외주"
@@ -170,6 +171,17 @@
     },
     {
       "source": "위시켓",
+      "title": "Nutanix/VMware 기반 조선사 인프라 전환 및 스토리지 교체 엔지니어",
+      "url": "https://project.wishket.com/project/160358/",
+      "budget": "7,500,000원/월",
+      "posted_at": "2026-12-30",
+      "work_type": "상주",
+      "tags": [
+        "기간제"
+      ]
+    },
+    {
+      "source": "위시켓",
       "title": "Figma/AI 기반 UX/UI 디자인 교육과정 오프라인 튜터",
       "url": "https://project.wishket.com/project/160339/",
       "budget": "7,000,000원/월",
@@ -181,7 +193,7 @@
     },
     {
       "source": "위시켓",
-      "title": "Python/FastAPI 기반 AI 교육 플랫폼 백엔드 개발",
+      "title": "Python 백엔드 개발자 (RAG AI Agent 서비스 운영 경험 필수)",
       "url": "https://project.wishket.com/project/160336/",
       "budget": "6,000,000원/월",
       "posted_at": "2026-12-29",
@@ -231,33 +243,45 @@
       ]
     },
     {
-      "source": "위시켓",
-      "title": "LLM/STT 기반 소상공인 업무 자동화 SaaS 플랫폼 풀스택 개발",
-      "url": "https://project.wishket.com/project/160325/",
-      "budget": "3,000,000원/월",
-      "posted_at": "2026-12-28",
-      "work_type": "상주",
+      "source": "크몽엔터프라이즈",
+      "title": "기자단 소책자 기획 및 편집 디자인, 50부 인쇄",
+      "url": "https://kmong.com/enterprise/requests/227763",
+      "budget": "7,000,000원",
+      "posted_at": "",
+      "work_type": "원격",
       "tags": [
-        "기간제",
-        "AI · 경력 무관",
-        "coding · 경력 무관",
-        "Claude Code · 경력 무관",
-        "Android · 경력 무관",
-        "iOS · 경력 무관"
+        "외주",
+        "디자인",
+        "패키지·제품 디자인",
+        "22일"
       ]
     },
     {
       "source": "크몽엔터프라이즈",
-      "title": "[잠실] 생성형 AI Agent 분석 환경 구축",
-      "url": "https://kmong.com/enterprise/requests/227758",
-      "budget": "9,000,000원/월",
+      "title": "산업제품 마케팅 전략 및 내부 진단 컨설팅",
+      "url": "https://kmong.com/enterprise/requests/227761",
+      "budget": "20,000,000원",
       "posted_at": "",
-      "work_type": "상주",
+      "work_type": "원격",
       "tags": [
-        "상주",
-        "IT·프로그래밍",
-        "AI",
-        "30일"
+        "외주",
+        "마케팅",
+        "마케팅 컨설팅",
+        "180일"
+      ]
+    },
+    {
+      "source": "크몽엔터프라이즈",
+      "title": "뷰티·패션 유튜브 영상 편집",
+      "url": "https://kmong.com/enterprise/requests/227748",
+      "budget": "5,000,000원",
+      "posted_at": "",
+      "work_type": "원격",
+      "tags": [
+        "외주",
+        "영상·사진·음향",
+        "기업 유튜브 제작",
+        "31일"
       ]
     },
     {
@@ -272,6 +296,104 @@
         "IT·프로그래밍",
         "보안",
         "55일"
+      ]
+    },
+    {
+      "source": "크몽엔터프라이즈",
+      "title": "카드 혜택 알림 앱 '카노' UI/UX 디자인시스템구축",
+      "url": "https://kmong.com/enterprise/requests/227734",
+      "budget": "5,000,000원",
+      "posted_at": "",
+      "work_type": "원격",
+      "tags": [
+        "외주",
+        "디자인",
+        "웹·모바일 디자인",
+        "53일"
+      ]
+    },
+    {
+      "source": "크몽엔터프라이즈",
+      "title": "[상주] 게임사 Redis,MongoDB 운영 엔지니어",
+      "url": "https://kmong.com/enterprise/requests/227706",
+      "budget": "8,000,000원/월",
+      "posted_at": "",
+      "work_type": "상주",
+      "tags": [
+        "상주",
+        "IT·프로그래밍",
+        "데이터베이스",
+        "360일"
+      ]
+    },
+    {
+      "source": "크몽엔터프라이즈",
+      "title": "3D메타버스형 온라인 법당 게임개발",
+      "url": "https://kmong.com/enterprise/requests/227695",
+      "budget": "5,000,000원",
+      "posted_at": "",
+      "work_type": "원격",
+      "tags": [
+        "외주",
+        "IT·프로그래밍",
+        "게임",
+        "79일"
+      ]
+    },
+    {
+      "source": "크몽엔터프라이즈",
+      "title": "[상주] GitLab + Cloud 보안솔루션 운영",
+      "url": "https://kmong.com/enterprise/requests/227591",
+      "budget": "6,000,000원/월",
+      "posted_at": "",
+      "work_type": "상주",
+      "tags": [
+        "상주",
+        "IT·프로그래밍",
+        "시스템·네트워크·인프라",
+        "360일"
+      ]
+    },
+    {
+      "source": "크몽엔터프라이즈",
+      "title": "[상주] A보험사 AWS 엔지니어",
+      "url": "https://kmong.com/enterprise/requests/227592",
+      "budget": "7,000,000원/월",
+      "posted_at": "",
+      "work_type": "상주",
+      "tags": [
+        "상주",
+        "IT·프로그래밍",
+        "클라우드",
+        "90일"
+      ]
+    },
+    {
+      "source": "크몽엔터프라이즈",
+      "title": "[상주] 여의도 증권사 AWS 운영",
+      "url": "https://kmong.com/enterprise/requests/227598",
+      "budget": "8,500,000원/월",
+      "posted_at": "",
+      "work_type": "상주",
+      "tags": [
+        "상주",
+        "IT·프로그래밍",
+        "클라우드",
+        "360일"
+      ]
+    },
+    {
+      "source": "크몽엔터프라이즈",
+      "title": "[잠실] 생성형 AI Agent 분석 환경 구축",
+      "url": "https://kmong.com/enterprise/requests/227758",
+      "budget": "9,000,000원/월",
+      "posted_at": "",
+      "work_type": "상주",
+      "tags": [
+        "상주",
+        "IT·프로그래밍",
+        "AI",
+        "30일"
       ]
     },
     {
@@ -360,132 +482,6 @@
     },
     {
       "source": "크몽엔터프라이즈",
-      "title": "카드 혜택 알림 앱 '카노' UI/UX 디자인시스템구축",
-      "url": "https://kmong.com/enterprise/requests/227734",
-      "budget": "5,000,000원",
-      "posted_at": "",
-      "work_type": "원격",
-      "tags": [
-        "외주",
-        "디자인",
-        "웹·모바일 디자인",
-        "53일"
-      ]
-    },
-    {
-      "source": "크몽엔터프라이즈",
-      "title": "외국인 고객 미용실 AI 상담·예약 관리 웹 신규개발",
-      "url": "https://kmong.com/enterprise/requests/227711",
-      "budget": "33,000,000원",
-      "posted_at": "",
-      "work_type": "원격",
-      "tags": [
-        "외주",
-        "IT·프로그래밍",
-        "웹사이트 개발",
-        "88일"
-      ]
-    },
-    {
-      "source": "크몽엔터프라이즈",
-      "title": "[상주] 게임사 Redis,MongoDB 운영 엔지니어",
-      "url": "https://kmong.com/enterprise/requests/227706",
-      "budget": "8,000,000원/월",
-      "posted_at": "",
-      "work_type": "상주",
-      "tags": [
-        "상주",
-        "IT·프로그래밍",
-        "데이터베이스",
-        "360일"
-      ]
-    },
-    {
-      "source": "크몽엔터프라이즈",
-      "title": "3D메타버스형 온라인 법당 게임개발",
-      "url": "https://kmong.com/enterprise/requests/227695",
-      "budget": "5,000,000원",
-      "posted_at": "",
-      "work_type": "원격",
-      "tags": [
-        "외주",
-        "IT·프로그래밍",
-        "게임",
-        "79일"
-      ]
-    },
-    {
-      "source": "크몽엔터프라이즈",
-      "title": "[상주] GitLab + Cloud 보안솔루션 운영",
-      "url": "https://kmong.com/enterprise/requests/227591",
-      "budget": "6,000,000원/월",
-      "posted_at": "",
-      "work_type": "상주",
-      "tags": [
-        "상주",
-        "IT·프로그래밍",
-        "시스템·네트워크·인프라",
-        "360일"
-      ]
-    },
-    {
-      "source": "크몽엔터프라이즈",
-      "title": "[상주] A보험사 AWS 엔지니어",
-      "url": "https://kmong.com/enterprise/requests/227592",
-      "budget": "7,000,000원/월",
-      "posted_at": "",
-      "work_type": "상주",
-      "tags": [
-        "상주",
-        "IT·프로그래밍",
-        "클라우드",
-        "90일"
-      ]
-    },
-    {
-      "source": "크몽엔터프라이즈",
-      "title": "[상주] 여의도 증권사 AWS 운영",
-      "url": "https://kmong.com/enterprise/requests/227598",
-      "budget": "8,500,000원/월",
-      "posted_at": "",
-      "work_type": "상주",
-      "tags": [
-        "상주",
-        "IT·프로그래밍",
-        "클라우드",
-        "360일"
-      ]
-    },
-    {
-      "source": "크몽엔터프라이즈",
-      "title": "관광시설 온·오프라인 통합 마케팅",
-      "url": "https://kmong.com/enterprise/requests/227545",
-      "budget": "5,000,000원",
-      "posted_at": "",
-      "work_type": "원격",
-      "tags": [
-        "외주",
-        "마케팅",
-        "마케팅 컨설팅",
-        "31일"
-      ]
-    },
-    {
-      "source": "크몽엔터프라이즈",
-      "title": "운영 중인 GTA5 FiveM RP 서버 개발자 모집",
-      "url": "https://kmong.com/enterprise/requests/227408",
-      "budget": "6,000,000원/월",
-      "posted_at": "",
-      "work_type": "상주",
-      "tags": [
-        "상주",
-        "IT·프로그래밍",
-        "게임",
-        "360일"
-      ]
-    },
-    {
-      "source": "크몽엔터프라이즈",
       "title": "[판교] B2B 브로슈어·영업자료 기획·제작",
       "url": "https://kmong.com/enterprise/requests/227742",
       "budget": "5,000,000원/월",
@@ -524,6 +520,34 @@
         "IT·프로그래밍",
         "보안",
         "360일"
+      ]
+    },
+    {
+      "source": "크몽엔터프라이즈",
+      "title": "여의도 한국예탁결제원 WebSquare 분석/개발",
+      "url": "https://kmong.com/enterprise/requests/227723",
+      "budget": "8,000,000원/월",
+      "posted_at": "",
+      "work_type": "상주",
+      "tags": [
+        "상주",
+        "IT·프로그래밍",
+        "웹사이트 개발",
+        "780일"
+      ]
+    },
+    {
+      "source": "크몽엔터프라이즈",
+      "title": "외국인 고객 미용실 AI 상담·예약 관리 웹 신규개발",
+      "url": "https://kmong.com/enterprise/requests/227711",
+      "budget": "33,000,000원",
+      "posted_at": "",
+      "work_type": "원격",
+      "tags": [
+        "외주",
+        "IT·프로그래밍",
+        "웹사이트 개발",
+        "88일"
       ]
     },
     {
@@ -654,6 +678,20 @@
     },
     {
       "source": "크몽엔터프라이즈",
+      "title": "식품안전나라 음식점 업주변경 데이터 자동 수집",
+      "url": "https://kmong.com/enterprise/requests/227689",
+      "budget": "5,000,000원",
+      "posted_at": "",
+      "work_type": "원격",
+      "tags": [
+        "외주",
+        "IT·프로그래밍",
+        "프로그램 개발",
+        "6일"
+      ]
+    },
+    {
+      "source": "크몽엔터프라이즈",
       "title": "동백꽃 텍스타일 디자인 개발",
       "url": "https://kmong.com/enterprise/requests/227691",
       "budget": "5,000,000원",
@@ -664,6 +702,62 @@
         "디자인",
         "패키지·제품 디자인",
         "11일"
+      ]
+    },
+    {
+      "source": "크몽엔터프라이즈",
+      "title": "[강서] 새마을금고 고객·수신 분석설계 (계정계)",
+      "url": "https://kmong.com/enterprise/requests/227679",
+      "budget": "6,000,000원/월",
+      "posted_at": "",
+      "work_type": "상주",
+      "tags": [
+        "상주",
+        "IT·프로그래밍",
+        "프로그램 개발",
+        "720일"
+      ]
+    },
+    {
+      "source": "크몽엔터프라이즈",
+      "title": "[여의도] 우리투자증권 업무계 개발 (소리마치)",
+      "url": "https://kmong.com/enterprise/requests/227680",
+      "budget": "8,500,000원/월",
+      "posted_at": "",
+      "work_type": "상주",
+      "tags": [
+        "상주",
+        "IT·프로그래밍",
+        "프로그램 개발",
+        "180일"
+      ]
+    },
+    {
+      "source": "크몽엔터프라이즈",
+      "title": "[대구] 전산센터 클라우드 인프라 운영",
+      "url": "https://kmong.com/enterprise/requests/227685",
+      "budget": "7,500,000원/월",
+      "posted_at": "",
+      "work_type": "상주",
+      "tags": [
+        "상주",
+        "IT·프로그래밍",
+        "클라우드",
+        "720일"
+      ]
+    },
+    {
+      "source": "크몽엔터프라이즈",
+      "title": "[대구] 전산센터 DBMS 기술지원",
+      "url": "https://kmong.com/enterprise/requests/227686",
+      "budget": "6,500,000원/월",
+      "posted_at": "",
+      "work_type": "상주",
+      "tags": [
+        "상주",
+        "IT·프로그래밍",
+        "데이터베이스",
+        "720일"
       ]
     },
     {
@@ -710,6 +804,20 @@
     },
     {
       "source": "크몽엔터프라이즈",
+      "title": "인테리어 설계 작업 가능하신 분 모집(스케치업 등)",
+      "url": "https://kmong.com/enterprise/requests/227599",
+      "budget": "3,000,000원/월",
+      "posted_at": "",
+      "work_type": "상주",
+      "tags": [
+        "상주",
+        "디자인",
+        "공간디자인·도면 ",
+        "90일"
+      ]
+    },
+    {
+      "source": "크몽엔터프라이즈",
       "title": "[프로젝트 외주] 무인 자판기·보관함 제어보드 펌웨어",
       "url": "https://kmong.com/enterprise/requests/227604",
       "budget": "5,000,000원",
@@ -720,6 +828,20 @@
         "IT·프로그래밍",
         "프로그램 개발",
         "19일"
+      ]
+    },
+    {
+      "source": "크몽엔터프라이즈",
+      "title": "[사당] 방사청 통합 연계시스템 DA",
+      "url": "https://kmong.com/enterprise/requests/227611",
+      "budget": "8,500,000원/월",
+      "posted_at": "",
+      "work_type": "상주",
+      "tags": [
+        "상주",
+        "IT·프로그래밍",
+        "데이터베이스",
+        "330일"
       ]
     },
     {
@@ -818,132 +940,6 @@
         "IT·프로그래밍",
         "클라우드",
         "420일"
-      ]
-    },
-    {
-      "source": "크몽엔터프라이즈",
-      "title": "[상주] GitLab 버전 마이그레이션 PL 아키텍처",
-      "url": "https://kmong.com/enterprise/requests/227596",
-      "budget": "8,000,000원/월",
-      "posted_at": "",
-      "work_type": "상주",
-      "tags": [
-        "상주",
-        "IT·프로그래밍",
-        "시스템·네트워크·인프라",
-        "60일"
-      ]
-    },
-    {
-      "source": "크몽엔터프라이즈",
-      "title": "[상주] GitLab 버전 마이그레이션 엔지니어",
-      "url": "https://kmong.com/enterprise/requests/227597",
-      "budget": "6,000,000원/월",
-      "posted_at": "",
-      "work_type": "상주",
-      "tags": [
-        "상주",
-        "IT·프로그래밍",
-        "시스템·네트워크·인프라",
-        "60일"
-      ]
-    },
-    {
-      "source": "크몽엔터프라이즈",
-      "title": "[문래] 홈쇼핑 App 운영 및 개발 (Flutter)",
-      "url": "https://kmong.com/enterprise/requests/227581",
-      "budget": "6,000,000원/월",
-      "posted_at": "",
-      "work_type": "상주",
-      "tags": [
-        "상주",
-        "IT·프로그래밍",
-        "프로그램 개발",
-        "180일"
-      ]
-    },
-    {
-      "source": "크몽엔터프라이즈",
-      "title": "기존Flash기반 한글교육용앱 Android 전환 개발",
-      "url": "https://kmong.com/enterprise/requests/227570",
-      "budget": "15,400,000원",
-      "posted_at": "",
-      "work_type": "원격",
-      "tags": [
-        "외주",
-        "IT·프로그래밍",
-        "모바일앱 개발",
-        "61일"
-      ]
-    },
-    {
-      "source": "크몽엔터프라이즈",
-      "title": "발리 전문 여행사 신규 예약 플랫폼 오픈 연계 SNS·",
-      "url": "https://kmong.com/enterprise/requests/227575",
-      "budget": "5,000,000원",
-      "posted_at": "",
-      "work_type": "원격",
-      "tags": [
-        "외주",
-        "마케팅",
-        "퍼포먼스 마케팅",
-        "50일"
-      ]
-    },
-    {
-      "source": "크몽엔터프라이즈",
-      "title": "뷰티 브랜드 상세페이지 4종 및 홈페이지 디자인",
-      "url": "https://kmong.com/enterprise/requests/227573",
-      "budget": "5,000,000원",
-      "posted_at": "",
-      "work_type": "원격",
-      "tags": [
-        "외주",
-        "디자인",
-        "웹·모바일 디자인",
-        "47일"
-      ]
-    },
-    {
-      "source": "크몽엔터프라이즈",
-      "title": "M365 Teams 기반 사내 업무구조 설계·구축",
-      "url": "https://kmong.com/enterprise/requests/227569",
-      "budget": "5,000,000원",
-      "posted_at": "",
-      "work_type": "원격",
-      "tags": [
-        "외주",
-        "IT·프로그래밍",
-        "IT컨설팅",
-        "86일"
-      ]
-    },
-    {
-      "source": "크몽엔터프라이즈",
-      "title": "AR 기반 모바일 앱(실내 전시/야외 스토리) 개발",
-      "url": "https://kmong.com/enterprise/requests/227559",
-      "budget": "15,000,000원",
-      "posted_at": "",
-      "work_type": "원격",
-      "tags": [
-        "외주",
-        "IT·프로그래밍",
-        "모바일앱 개발",
-        "121일"
-      ]
-    },
-    {
-      "source": "크몽엔터프라이즈",
-      "title": "사주 플랫폼 매출 증대를 위한 종합 마케팅 프로젝트",
-      "url": "https://kmong.com/enterprise/requests/227529",
-      "budget": "10,000,000원",
-      "posted_at": "",
-      "work_type": "원격",
-      "tags": [
-        "외주",
-        "마케팅",
-        "종합광고대행",
-        "31일"
       ]
     }
   ]
