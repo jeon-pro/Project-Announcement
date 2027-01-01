@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-31T05:55:44.626031+00:00",
+  "generated_at": "2027-01-01T06:22:15.361581+00:00",
   "count": 70,
   "items": [
     {
@@ -134,6 +134,17 @@
     },
     {
       "source": "위시켓",
+      "title": "Python 기반 Data Science / ML·DL 교육 과정 튜터",
+      "url": "https://project.wishket.com/project/160369/",
+      "budget": "7,000,000원/월",
+      "posted_at": "2026-12-31",
+      "work_type": "상주",
+      "tags": [
+        "기간제"
+      ]
+    },
+    {
+      "source": "위시켓",
       "title": "Tableau 기반 데이터 파이프라인·대시보드 구축 데이터 엔지니어",
       "url": "https://project.wishket.com/project/160352/",
       "budget": "5,000,000원/월",
@@ -232,17 +243,6 @@
       ]
     },
     {
-      "source": "위시켓",
-      "title": "생성형 AI 기반 보험사 회계·재무 업무 AI 도입 컨설팅",
-      "url": "https://project.wishket.com/project/160324/",
-      "budget": "협의 후 결정",
-      "posted_at": "2026-12-28",
-      "work_type": "상주",
-      "tags": [
-        "기간제"
-      ]
-    },
-    {
       "source": "크몽엔터프라이즈",
       "title": "기자단 소책자 기획 및 편집 디자인, 50부 인쇄",
       "url": "https://kmong.com/enterprise/requests/227763",
@@ -296,20 +296,6 @@
         "IT·프로그래밍",
         "보안",
         "55일"
-      ]
-    },
-    {
-      "source": "크몽엔터프라이즈",
-      "title": "카드 혜택 알림 앱 '카노' UI/UX 디자인시스템구축",
-      "url": "https://kmong.com/enterprise/requests/227734",
-      "budget": "5,000,000원",
-      "posted_at": "",
-      "work_type": "원격",
-      "tags": [
-        "외주",
-        "디자인",
-        "웹·모바일 디자인",
-        "53일"
       ]
     },
     {
@@ -492,6 +478,20 @@
         "디자인",
         "인쇄용 홍보물 디자인",
         "60일"
+      ]
+    },
+    {
+      "source": "크몽엔터프라이즈",
+      "title": "카드 혜택 알림 앱 '카노' UI/UX 디자인시스템구축",
+      "url": "https://kmong.com/enterprise/requests/227734",
+      "budget": "5,000,000원",
+      "posted_at": "",
+      "work_type": "원격",
+      "tags": [
+        "외주",
+        "디자인",
+        "웹·모바일 디자인",
+        "53일"
       ]
     },
     {
