@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-01T06:22:15.361581+00:00",
+  "generated_at": "2027-01-02T05:46:05.037409+00:00",
   "count": 70,
   "items": [
     {
@@ -286,20 +286,6 @@
     },
     {
       "source": "크몽엔터프라이즈",
-      "title": "대형 바베큐 그릴 2대 제작",
-      "url": "https://kmong.com/enterprise/requests/227744",
-      "budget": "5,000,000원",
-      "posted_at": "",
-      "work_type": "원격",
-      "tags": [
-        "외주",
-        "IT·프로그래밍",
-        "보안",
-        "55일"
-      ]
-    },
-    {
-      "source": "크몽엔터프라이즈",
       "title": "[상주] 게임사 Redis,MongoDB 운영 엔지니어",
       "url": "https://kmong.com/enterprise/requests/227706",
       "budget": "8,000,000원/월",
@@ -310,20 +296,6 @@
         "IT·프로그래밍",
         "데이터베이스",
         "360일"
-      ]
-    },
-    {
-      "source": "크몽엔터프라이즈",
-      "title": "3D메타버스형 온라인 법당 게임개발",
-      "url": "https://kmong.com/enterprise/requests/227695",
-      "budget": "5,000,000원",
-      "posted_at": "",
-      "work_type": "원격",
-      "tags": [
-        "외주",
-        "IT·프로그래밍",
-        "게임",
-        "79일"
       ]
     },
     {
@@ -380,6 +352,20 @@
         "IT·프로그래밍",
         "AI",
         "30일"
+      ]
+    },
+    {
+      "source": "크몽엔터프라이즈",
+      "title": "대형 바베큐 그릴 2대 제작",
+      "url": "https://kmong.com/enterprise/requests/227744",
+      "budget": "5,000,000원",
+      "posted_at": "",
+      "work_type": "원격",
+      "tags": [
+        "외주",
+        "IT·프로그래밍",
+        "보안",
+        "55일"
       ]
     },
     {
@@ -940,6 +926,20 @@
         "IT·프로그래밍",
         "클라우드",
         "420일"
+      ]
+    },
+    {
+      "source": "크몽엔터프라이즈",
+      "title": "[상주] GitLab 버전 마이그레이션 PL 아키텍처",
+      "url": "https://kmong.com/enterprise/requests/227596",
+      "budget": "8,000,000원/월",
+      "posted_at": "",
+      "work_type": "상주",
+      "tags": [
+        "상주",
+        "IT·프로그래밍",
+        "시스템·네트워크·인프라",
+        "60일"
       ]
     }
   ]
